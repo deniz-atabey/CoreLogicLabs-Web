@@ -5,7 +5,7 @@
 The official static website for [CoreLogicLabs](https://play.google.com/store/apps/dev?id=8711780632580992511) — an AI-powered indie mobile studio on Google Play.
 
 ## 🌐 Live Site
-Once deployed: `https://denniss83.github.io/CoreLogicLabs-Web`
+Once deployed: `https://deniz-atabey.github.io/CoreLogicLabs-Web`
 
 ## 🛠️ Tech Stack
 - Pure HTML5 + CSS3 + Vanilla JavaScript
@@ -25,7 +25,7 @@ Once deployed: `https://denniss83.github.io/CoreLogicLabs-Web`
 2. Source: **Deploy from a branch**
 3. Branch: **main** / **root**
 4. Click **Save**
-5. Site will be live at `https://denniss83.github.io/CoreLogicLabs-Web`
+5. Site will be live at `https://deniz-atabey.github.io/CoreLogicLabs-Web`
 
 ## ➕ Adding New App Cards
 Copy this HTML block into the `.apps-grid` div in `index.html`:

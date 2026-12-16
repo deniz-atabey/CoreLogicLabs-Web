@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://denniss83.github.io/CoreLogicLabs-Web/sitemap.xml
+Sitemap: https://deniz-atabey.github.io/CoreLogicLabs-Web/sitemap.xml
